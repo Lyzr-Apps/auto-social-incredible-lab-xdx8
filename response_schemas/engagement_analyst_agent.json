@@ -1,0 +1,43 @@
+{
+  "agent_name": "Engagement Analyst Agent",
+  "agent_id": "6997aac9849501fb4267fa4b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "trend_analysis": {
+      "summary": "string",
+      "key_trends": ["string"],
+      "engagement_insights": "string"
+    },
+    "optimal_posting_times": {
+      "instagram": {
+        "best_days": ["string"],
+        "best_times": ["string"],
+        "reasoning": "string"
+      },
+      "tiktok": {
+        "best_days": ["string"],
+        "best_times": ["string"],
+        "reasoning": "string"
+      }
+    },
+    "benchmarks": {
+      "industry_avg_engagement_rate": "string",
+      "top_performing_content_types": ["string"],
+      "recommendations": ["string"]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "impressions": "string",
+        "engagement_rate": "string",
+        "follower_growth": "string"
+      },
+      "tiktok": {
+        "impressions": "string",
+        "engagement_rate": "string",
+        "follower_growth": "string"
+      }
+    }
+  }
+}

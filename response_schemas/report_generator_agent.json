@@ -1,0 +1,38 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6997aac9c00585daae144d05",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "report_title": "string",
+    "date_range": "string",
+    "executive_summary": "string",
+    "overall_metrics": {
+      "total_posts": "string",
+      "total_reach": "string",
+      "avg_engagement_rate": "string",
+      "follower_growth": "string",
+      "top_platform": "string"
+    },
+    "platform_breakdown": {
+      "instagram": {
+        "posts": "string",
+        "reach": "string",
+        "engagement_rate": "string",
+        "top_content": "string",
+        "growth": "string"
+      },
+      "tiktok": {
+        "posts": "string",
+        "reach": "string",
+        "engagement_rate": "string",
+        "top_content": "string",
+        "growth": "string"
+      }
+    },
+    "key_insights": ["string"],
+    "recommendations": ["string"],
+    "next_steps": ["string"]
+  }
+}

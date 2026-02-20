@@ -1,0 +1,108 @@
+{
+  "agent_name": "Engagement Analyst Agent",
+  "agent_id": "6997aac9849501fb4267fa4b",
+  "description": "Analyzes social media engagement trends, benchmarks performance against industry standards, and recommends optimal posting times for Instagram and TikTok.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trend_analysis": {
+      "summary": "string",
+      "key_trends": [
+        "string"
+      ],
+      "engagement_insights": "string"
+    },
+    "optimal_posting_times": {
+      "instagram": {
+        "best_days": [
+          "string"
+        ],
+        "best_times": [
+          "string"
+        ],
+        "reasoning": "string"
+      },
+      "tiktok": {
+        "best_days": [
+          "string"
+        ],
+        "best_times": [
+          "string"
+        ],
+        "reasoning": "string"
+      }
+    },
+    "benchmarks": {
+      "industry_avg_engagement_rate": "string",
+      "top_performing_content_types": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "impressions": "string",
+        "engagement_rate": "string",
+        "follower_growth": "string"
+      },
+      "tiktok": {
+        "impressions": "string",
+        "engagement_rate": "string",
+        "follower_growth": "string"
+      }
+    }
+  },
+  "example_response": {
+    "trend_analysis": {
+      "summary": "sample string",
+      "key_trends": [
+        "sample string"
+      ],
+      "engagement_insights": "sample string"
+    },
+    "optimal_posting_times": {
+      "instagram": {
+        "best_days": [
+          "sample string"
+        ],
+        "best_times": [
+          "sample string"
+        ],
+        "reasoning": "sample string"
+      },
+      "tiktok": {
+        "best_days": [
+          "sample string"
+        ],
+        "best_times": [
+          "sample string"
+        ],
+        "reasoning": "sample string"
+      }
+    },
+    "benchmarks": {
+      "industry_avg_engagement_rate": "sample string",
+      "top_performing_content_types": [
+        "sample string"
+      ],
+      "recommendations": [
+        "sample string"
+      ]
+    },
+    "platform_metrics": {
+      "instagram": {
+        "impressions": "sample string",
+        "engagement_rate": "sample string",
+        "follower_growth": "sample string"
+      },
+      "tiktok": {
+        "impressions": "sample string",
+        "engagement_rate": "sample string",
+        "follower_growth": "sample string"
+      }
+    }
+  }
+}

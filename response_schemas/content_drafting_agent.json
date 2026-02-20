@@ -1,0 +1,33 @@
+{
+  "agent_name": "Content Drafting Agent",
+  "agent_id": "6997aac88e218610bb1f139e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "instagram_posts": [
+      {
+        "caption": "string",
+        "hashtags": ["string"],
+        "visual_suggestion": "string",
+        "best_posting_time": "string",
+        "content_type": "string"
+      }
+    ],
+    "tiktok_posts": [
+      {
+        "caption": "string",
+        "hook": "string",
+        "hashtags": ["string"],
+        "video_concept": "string",
+        "best_posting_time": "string",
+        "content_type": "string"
+      }
+    ],
+    "general_recommendations": {
+      "content_themes": ["string"],
+      "posting_frequency": "string",
+      "audience_notes": "string"
+    }
+  }
+}
